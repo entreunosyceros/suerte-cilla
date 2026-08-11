@@ -17,7 +17,7 @@
     <string name="about_title">Acerca de SuerteCilla</string>
     <string name="about_body">SuerteCilla te permite definir un rango de números y elegir uno al azar agitando el teléfono. Mientras sacudes, los números van cambiando de forma aleatoria en la bola; al dejar de mover el teléfono se detiene el cambio y queda el resultado.\n\nPuedes decidir si los números ya salidos siguen participando o se eliminan de las siguientes tiradas, y elegir entre modo claro u oscuro.</string>
     <string name="open_github">Ver en GitHub</string>
-    <string name="github_url">https://github.com/entreunosyceros/suertecilla</string>
+    <string name="github_url">https://github.com/entreunosyceros/suerte-cilla</string>
     <string name="no_numbers_left">No quedan números disponibles. Restablece el rango.</string>
     <string name="invalid_range">El valor «desde» debe ser menor o igual que «hasta»</string>
     <string name="back">Volver</string>
