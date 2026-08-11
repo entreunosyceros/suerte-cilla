@@ -4,7 +4,19 @@
 <img width="684" height="601" alt="logo" src="https://github.com/user-attachments/assets/be38f4fc-a3d3-489f-bd62-842032d63550" />
 </p>
 
+<p align="center">
+  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Platform Android"></a>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"></a>
+  <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/Jetpack%20Compose-Yes-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"></a>
+  <img src="https://img.shields.io/badge/minSdk-26-orange" alt="minSdk 26">
+  <img src="https://img.shields.io/badge/targetSdk-35-blue" alt="targetSdk 35">
+  <img src="https://img.shields.io/badge/version-1.0.0-brightgreen" alt="Version 1.0.0">
+  <a href="https://github.com/entreunosyceros/suertecilla"><img src="https://img.shields.io/badge/GitHub-entreunosyceros%2Fsuertecilla-181717?logo=github" alt="GitHub"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License MIT"></a>
+</p>
+
 Aplicación Android para elegir un número al azar agitando el teléfono.
+
 
 ## Funciones
 
