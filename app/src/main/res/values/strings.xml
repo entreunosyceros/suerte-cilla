@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SuerteCilla</string>
+    <string name="range_from">Desde</string>
+    <string name="range_to">Hasta</string>
+    <string name="shake_hint">Agita el teléfono para elegir un número</string>
+    <string name="shaking">¡Sacudiendo!</string>
+    <string name="settings">Opciones</string>
+    <string name="remove_drawn">Eliminar números ya salidos</string>
+    <string name="remove_drawn_summary">Si está activo, los números elegidos no vuelven a salir</string>
+    <string name="dark_theme">Modo oscuro</string>
+    <string name="dark_theme_summary">Desactiva esta opción para usar el modo claro</string>
+    <string name="reset_pool">Restablecer números</string>
+    <string name="remaining">Disponibles: %1$d</string>
+    <string name="drawn_history">Historial</string>
+    <string name="about">Acerca de</string>
+    <string name="about_title">Acerca de SuerteCilla</string>
+    <string name="about_body">SuerteCilla te permite definir un rango de números y elegir uno al azar agitando el teléfono. Mientras sacudes, los números van cambiando de forma aleatoria en la bola; al dejar de mover el teléfono se detiene el cambio y queda el resultado.\n\nPuedes decidir si los números ya salidos siguen participando o se eliminan de las siguientes tiradas, y elegir entre modo claro u oscuro.</string>
+    <string name="open_github">Ver en GitHub</string>
+    <string name="github_url">https://github.com/entreunosyceros/suertecilla</string>
+    <string name="no_numbers_left">No quedan números disponibles. Restablece el rango.</string>
+    <string name="invalid_range">El valor «desde» debe ser menor o igual que «hasta»</string>
+    <string name="back">Volver</string>
+</resources>
