@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/targetSdk-35-blue" alt="targetSdk 35">
   <img src="https://img.shields.io/badge/version-1.0.0-brightgreen" alt="Version 1.0.0">
   <a href="https://github.com/entreunosyceros/suertecilla"><img src="https://img.shields.io/badge/GitHub-entreunosyceros%2Fsuertecilla-181717?logo=github" alt="GitHub"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License GPL-3.0"></a>
 </p>
 
 Aplicación Android para elegir un número al azar agitando el teléfono.
