@@ -1,5 +1,9 @@
 # SuerteCilla
 
+<p align="center">
+<img width="684" height="601" alt="logo" src="https://github.com/user-attachments/assets/be38f4fc-a3d3-489f-bd62-842032d63550" />
+</p>
+
 Aplicación Android para elegir un número al azar agitando el teléfono.
 
 ## Funciones
