@@ -49,15 +49,37 @@ El APK quedará en `app/build/outputs/apk/debug/`.
 ## Estructura
 
 ```
-app/src/main/java/com/entreunosyceros/suertecilla/
-├── MainActivity.kt
-├── MainViewModel.kt
-├── ui/
-│   ├── components/BingoBall.kt
-│   ├── screens/HomeScreen.kt
-│   ├── screens/SettingsScreen.kt
-│   └── theme/Theme.kt
-└── util/
-    ├── ShakeDetector.kt
-    └── SettingsRepository.kt
+SuerteCilla/
+├── app/
+│   ├── build.gradle.kts
+│   └── src/main/
+│       ├── AndroidManifest.xml
+│       ├── java/com/entreunosyceros/suertecilla/
+│       │   ├── MainActivity.kt
+│       │   ├── MainViewModel.kt
+│       │   ├── SplashActivity.kt
+│       │   ├── ui/
+│       │   │   ├── components/
+│       │   │   │   └── BingoBall.kt
+│       │   │   ├── screens/
+│       │   │   │   ├── HomeScreen.kt
+│       │   │   │   └── SettingsScreen.kt   # Opciones + Acerca de
+│       │   │   └── theme/
+│       │   │       └── Theme.kt
+│       │   └── util/
+│       │       ├── SettingsRepository.kt
+│       │       └── ShakeDetector.kt
+│       └── res/
+│           ├── drawable/
+│           │   └── logo.png
+│           ├── mipmap-anydpi-v26/
+│           └── values/
+│               ├── colors.xml
+│               ├── strings.xml
+│               └── themes.xml
+├── gradle/
+├── build.gradle.kts
+├── settings.gradle.kts
+├── LICENSE
+└── README.md
 ```
